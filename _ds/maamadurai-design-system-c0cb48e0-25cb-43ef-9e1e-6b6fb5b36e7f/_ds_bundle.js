@@ -1427,7 +1427,7 @@ function TopStrip() {
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "mail",
     size: 12
-  }), " hello@maamadurai.com.au"), /*#__PURE__*/React.createElement("span", {
+  }), " info@maamadurai.com.au"), /*#__PURE__*/React.createElement("span", {
     style: {
       display: 'flex',
       alignItems: 'center',
